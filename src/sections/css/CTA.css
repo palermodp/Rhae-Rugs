@@ -1,0 +1,49 @@
+.cta {
+  padding: 120px 20px;
+  background: linear-gradient(135deg, #F2C200, #cfa800);
+  text-align: center;
+  color: #000;
+}
+
+/* Contenedor */
+.cta-container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Título */
+.cta h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  font-weight: 800;
+}
+
+/* Texto */
+.cta p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+/* Botón */
+.cta a {
+  display: inline-block;
+  background: #000;
+  color: #F2C200;
+
+  padding: 16px 40px;
+  border-radius: 50px;
+
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 1px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.cta a:hover {
+  transform: translateY(-4px) scale(1.05);
+  background: #111;
+}

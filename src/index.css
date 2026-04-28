@@ -1,0 +1,19 @@
+:root {
+  --primary: #F2C200;
+  --black: #000000;
+  --dark: #111111;
+  --gray: #888888;
+  --white: #ffffff;
+}
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Tipografía base */
+body {
+  font-family: Arial, sans-serif;
+}

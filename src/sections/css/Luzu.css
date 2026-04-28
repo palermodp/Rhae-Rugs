@@ -1,0 +1,102 @@
+.luzu {
+  padding: 120px 20px;
+  background: #000;
+  color: white;
+}
+
+/* Contenedor */
+.luzu-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+/* 🎥 Video */
+.luzu-video {
+  flex: 1;
+  min-width: 300px;
+
+  animation: fadeLeft 1s ease forwards;
+}
+
+.luzu-video video {
+  width: 100%;
+  border-radius: 20px;
+
+  box-shadow:
+    0 20px 60px rgba(0,0,0,0.8),
+    0 0 30px rgba(242, 194, 0, 0.2);
+
+  transition: transform 0.4s ease;
+}
+
+.luzu-video video:hover {
+  transform: scale(1.03);
+}
+
+/* 📝 Texto */
+.luzu-text {
+  flex: 1;
+  min-width: 300px;
+
+  animation: fadeRight 1s ease forwards;
+}
+
+/* Título */
+.luzu-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.luzu-text h2 span {
+  color: #F2C200;
+  text-shadow: 0 0 10px rgba(242, 194, 0, 0.4);
+}
+
+/* Texto */
+.luzu-text p {
+  margin-bottom: 15px;
+  color: #bbb;
+  line-height: 1.7;
+}
+
+/* Frase destacada */
+.highlight {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #F2C200;
+}
+
+/* Animaciones */
+@keyframes fadeLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .luzu-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
